@@ -1,0 +1,17 @@
+id_cliente,mes,idade,profissao,salario_anual,num_contas,num_cartoes,juros_emprestimo,num_emprestimos,dias_atraso,num_pagamentos_atrasados,num_verificacoes_credito,mix_credito,divida_total,taxa_uso_credito,idade_historico_credito,investimento_mensal,comportamento_pagamento,saldo_final_mes,score_credito,emprestimo_carro,emprestimo_casa,emprestimo_pessoal,emprestimo_credito,emprestimo_estudantil
+3392,1,23.0,cientista,19114.12,3.0,4.0,3.0,4.0,3.0,7.0,4.0,Bom,809.98,26.82,265.0,21.46,alto_gasto_pagamento_baixos,312.49,Good,1,1,1,1,0
+3392,2,23.0,cientista,19114.12,3.0,4.0,3.0,4.0,3.0,4.0,4.0,Bom,809.98,31.94,266.0,21.46,baixo_gasto_pagamento_alto,284.62,Good,1,1,1,1,0
+8625,1,28.0,professor,34847.84,2.0,4.0,6.0,1.0,3.0,4.0,2.0,Bom,605.03,24.46,319.0,39.68,baixo_gasto_pagamento_baixo,470.69,Standard,0,0,0,1,0
+8625,2,28.0,professor,34847.84,2.0,4.0,6.0,1.0,7.0,1.0,2.0,Bom,605.03,38.55,320.0,39.68,alto_gasto_pagamento_alto,484.59,Good,0,0,0,1,0
+11708,1,34.0,engenheiro,143162.64,1.0,5.0,8.0,3.0,5.0,8.0,3.0,Bom,1303.01,28.61,213.0,168.41,alto_gasto_pagamento_baixos,1043.31,Good,1,0,0,0,0
+11708,2,34.0,engenheiro,143162.64,1.0,5.0,8.0,3.0,13.0,6.0,3.0,Bom,1303.01,41.70,214.0,168.41,alto_gasto_pagamento_baixos,998.86,Good,1,0,0,0,0
+47249,1,54.0,empresario,30689.89,2.0,5.0,4.0,1.0,0.0,6.0,4.0,Bom,632.46,26.54,207.0,29.39,baixo_gasto_pagamento_alto,433.60,Standard,0,0,0,0,0
+47249,2,54.0,empresario,30689.89,2.0,5.0,4.0,1.0,5.0,3.0,4.0,Bom,632.46,35.27,208.0,29.39,baixo_gasto_pagamento_baixo,409.95,Standard,0,0,0,0,0
+7387,1,21.0,desenvolvedor,35547.71,7.0,5.0,5.0,0.0,5.0,15.0,4.0,Normal,943.86,39.79,368.0,37.64,alto_gasto_pagamento_medio,288.60,Standard,0,0,0,0,0
+7387,2,21.0,desenvolvedor,35547.71,7.0,5.0,5.0,0.0,9.0,15.0,4.0,Normal,943.86,27.02,369.0,37.64,alto_gasto_pagamento_medio,460.88,Standard,0,0,0,0,0
+21511,1,30.0,gerente_midia,34081.38,8.0,7.0,15.0,3.0,30.0,11.0,5.0,Normal,1704.18,24.44,176.0,29.32,baixo_gasto_pagamento_alto,298.19,Poor,1,0,0,0,1
+21511,2,30.0,gerente_midia,34081.38,8.0,7.0,15.0,3.0,30.0,14.0,5.0,Normal,1704.18,35.17,176.0,29.32,alto_gasto_pagamento_alto,392.19,Poor,1,0,0,0,1
+16727,1,23.0,medico,114838.41,2.0,5.0,7.0,3.0,13.0,11.0,3.0,Bom,1377.74,33.66,256.0,212.23,alto_gasto_pagamento_baixos,802.30,Good,1,0,1,0,0
+16727,2,23.0,medico,114838.41,2.0,5.0,7.0,3.0,14.0,8.0,3.0,Bom,1377.74,27.62,257.0,212.23,alto_gasto_pagamento_alto,785.25,Good,1,0,1,0,0
+24688,1,20.0,contador,92047.08,6.0,7.0,16.0,0.0,16.0,11.0,0.0,Normal,1296.64,37.11,350.0,59.28,alto_gasto_pagamento_alto,854.52,Standard,0,0,0,0,0
+24688,2,20.0,contador,92047.08,6.0,7.0,16.0,0.0,16.0,11.0,4.0,Normal,1296.64,39.46,351.0,59.28,baixo_gasto_pagamento_medio,328.66,Standard,0,0,0,0,0
