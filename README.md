@@ -116,7 +116,7 @@ jupyter notebook
 **Thalys Cotta**
 
 - GitHub: https://github.com/Thalysinho  
-- LinkedIn: (adicione seu link aqui)
+- LinkedIn: https://www.linkedin.com/in/thalys-cotta/
 
 ---
 
